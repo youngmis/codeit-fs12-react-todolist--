@@ -1,0 +1,16 @@
+{
+  "todos": [
+    {
+	    "id": "1",
+	    "title": "실습 코드 복습하기!",
+	    "completed": false,
+	    "createdAt": "2026.03.18 12:00:00"
+	  },
+    {
+	    "id": "2",
+	    "title": "타임어택 실습 참여하기!",
+	    "completed": true,
+	    "createdAt": "2026.03.19 12:00:00"
+	  }
+  ]
+}
